@@ -1,0 +1,15 @@
+server:
+  port: 9090
+
+spring:
+  datasource:
+    url: jdbc:postgresql://feedback-candidate-db.ct6w6sei815r.ap-south-1.rds.amazonaws.com/postgres
+    username: feedback
+    password: feedback2025
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
